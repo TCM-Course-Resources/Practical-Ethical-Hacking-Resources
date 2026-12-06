@@ -154,5 +154,8 @@ sumrecon: https://github.com/thatonetester/sumrecon
  #### sumrecon 
  * Github: https://github.com/thatonetester/sumrecon
  
+ #### MITRE CVE AWG Records MCP
+ * Free MCP server for MITRE CVE lookups - https://www.mcpstamp.com/free-servers/mitre-cve-awg-records-mcp/
+ 
  ### Setting up Your AD Lab Using Azure
  Building Free AD lab: https://medium.com/@kamran.bilgrami/ethical-hacking-lessons-building-free-active-directory-lab-in-azure-6c67a7eddd7f
